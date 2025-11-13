@@ -1,0 +1,14 @@
+streamlit
+pytesseract
+opencv-python
+Pillow
+fitz
+transformers
+torch
+easyocr
+matplotlib
+wordcloud
+scikit-learn
+python-docx
+spacy
+sentence-transformers
